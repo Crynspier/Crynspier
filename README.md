@@ -11,10 +11,6 @@
   &nbsp;&middot;&nbsp;
   <a href="https://crynspier.github.io/cadenzal/">Cadenzal Live</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://crates.io/crates/agecrypt"><code>agecrypt</code></a>
-  &nbsp;/&nbsp;
-  <a href="https://crates.io/crates/diffloom"><code>diffloom</code></a>
-  &nbsp;&middot;&nbsp;
   <a href="mailto:leon.zjakic@gmail.com">leon.zjakic@gmail.com</a>
 </p>
 
