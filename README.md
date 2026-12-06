@@ -11,6 +11,8 @@
   &nbsp;&middot;&nbsp;
   <a href="https://crynspier.github.io/cadenzal/">Cadenzal Live</a>
   &nbsp;&middot;&nbsp;
+  <a href="https://crynspier.github.io/donate">Donate</a>
+  &nbsp;&middot;&nbsp;
   <a href="mailto:leon.zjakic@gmail.com">leon.zjakic@gmail.com</a>
 </p>
 
