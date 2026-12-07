@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 104" width="100%" role="img" aria-label="52-week acoustic contribution waveform: 611 contributions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 104" width="100%" role="img" aria-label="52-week acoustic contribution waveform: 646 contributions">
   <defs>
     <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#e59348" stop-opacity="0"/>
@@ -24,7 +24,7 @@
 
   <rect x="1" y="1" width="858" height="102" rx="10" fill="#0b0e14" stroke="#242b3a" stroke-width="1.2"/>
   <text x="36" y="22" class="mono">52-WEEK COMMIT WAVEFORM · LOG SCALE</text>
-  <text x="824" y="22" text-anchor="end" class="mono"><tspan class="val">611</tspan> CONTRIBUTIONS · SYNCED 2026-12-06</text>
+  <text x="824" y="22" text-anchor="end" class="mono"><tspan class="val">646</tspan> CONTRIBUTIONS · SYNCED 2026-12-07</text>
 
   <line x1="36" y1="58" x2="824" y2="58" stroke="#1c2230" stroke-width="1"/>
 
@@ -81,7 +81,7 @@
   <rect x="768.0" y="56.5" width="8.0" height="3.0" rx="2" fill="#242b3a" fill-opacity="0.85"/>
   <rect x="782.8" y="47.0" width="8.0" height="22.0" rx="2" fill="#cfd6e4" fill-opacity="0.66"/>
   <rect x="797.7" y="39.0" width="8.0" height="38.0" rx="2" fill="#e59348" fill-opacity="0.84"/>
-  <rect x="812.6" y="51.0" width="8.0" height="14.0" rx="2" fill="#cfd6e4" fill-opacity="0.59"/>
+  <rect x="812.6" y="42.0" width="8.0" height="32.0" rx="2" fill="#e59348" fill-opacity="0.77"/>
     <rect class="scan" x="36" y="28" width="90" height="60" fill="url(#scanGrad)"/>
   </g>
 </svg>
