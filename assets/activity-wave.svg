@@ -24,7 +24,7 @@
 
   <rect x="1" y="1" width="858" height="102" rx="10" fill="#0b0e14" stroke="#242b3a" stroke-width="1.2"/>
   <text x="36" y="22" class="mono">52-WEEK COMMIT WAVEFORM · LOG SCALE</text>
-  <text x="824" y="22" text-anchor="end" class="mono"><tspan class="val">669</tspan> CONTRIBUTIONS · SYNCED 2026-12-10</text>
+  <text x="824" y="22" text-anchor="end" class="mono"><tspan class="val">669</tspan> CONTRIBUTIONS · SYNCED 2026-12-11</text>
 
   <line x1="36" y1="58" x2="824" y2="58" stroke="#1c2230" stroke-width="1"/>
 
